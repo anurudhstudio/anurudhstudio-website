@@ -6,33 +6,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Anurudh Studio | Building Useful Apps</title>
+    <title>Anurudh Studio | Building Useful Android Apps</title>
 
     <meta name="description"
-        content="Anurudh Studio builds simple, useful and innovative Android applications.">
+        content="Anurudh Studio is an independent app development studio creating simple, practical and innovative Android applications that make everyday life easier.">
 
+    <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#080d18">
 
-<!-- Website Icon -->
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://anurudhstudio.com/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
-<!-- SEO -->
-<meta name="robots" content="index, follow">
+    <!-- Open Graph -->
+    <meta property="og:title"
+        content="Anurudh Studio | Building Useful Apps">
 
-<link rel="canonical" href="https://www.anurudhstudio.com/">
+    <meta property="og:description"
+        content="We turn everyday problems into simple and useful Android applications.">
 
-<!-- Social Media Preview -->
-<meta property="og:title" content="Anurudh Studio | Building Useful Apps">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://anurudhstudio.com/">
+    <meta property="og:image"
+        content="https://anurudhstudio.com/og-image.png">
 
-<meta property="og:description"
-content="We build simple, useful and innovative Android applications.">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title"
+        content="Anurudh Studio | Building Useful Apps">
+    <meta name="twitter:description"
+        content="Simple technology. Useful digital experiences.">
+    <meta name="twitter:image"
+        content="https://anurudhstudio.com/og-image.png">
 
-<meta property="og:type" content="website">
-
-<meta property="og:url"
-content="https://www.anurudhstudio.com/">
-
-<meta name="twitter:card" content="summary">
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Anurudh Studio",
+        "url": "https://anurudhstudio.com/",
+        "description": "An independent app development studio creating useful Android applications."
+    }
+    </script>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -41,29 +56,37 @@ content="https://www.anurudhstudio.com/">
 
     <!-- NAVBAR -->
     <header class="navbar">
-        <a href="#" class="logo">
+
+        <a href="#home" class="logo" aria-label="Anurudh Studio Home">
             Anurudh<span>Studio</span>
         </a>
 
-        <nav class="nav-links" id="navLinks">
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
             <a href="#home">Home</a>
             <a href="#apps">Our Apps</a>
+            <a href="#approach">Our Approach</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
         </nav>
 
-        <a href="#apps" class="nav-button">Explore Apps ↗</a>
+        <a href="#apps" class="nav-button">
+            Explore Apps ↗
+        </a>
 
-        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"
-            aria-expanded="false">
+        <button class="menu-btn"
+            id="menuBtn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navLinks">
             ☰
         </button>
+
     </header>
 
 
-    <!-- HERO SECTION -->
     <main>
 
+        <!-- HERO SECTION -->
         <section class="hero" id="home">
 
             <div class="hero-content">
@@ -79,28 +102,39 @@ content="https://www.anurudhstudio.com/">
                 </h1>
 
                 <p>
-                    At Anurudh Studio, we create simple, useful
-                    and innovative Android applications designed
-                    to solve everyday problems.
+                    We create simple, practical and innovative
+                    Android applications designed to solve
+                    everyday problems and make technology
+                    more useful for everyone.
                 </p>
 
                 <div class="hero-buttons">
+
                     <a href="#apps" class="primary-btn">
                         Explore Our Apps →
                     </a>
 
                     <a href="#about" class="secondary-btn">
-                        About Studio
+                        Discover Our Studio
                     </a>
+
                 </div>
 
             </div>
 
+
             <div class="hero-visual">
+
                 <div class="visual-card">
+
                     <div class="visual-icon">✦</div>
+
                     <h3>Ideas into Apps.</h3>
-                    <p>Simple technology. Useful solutions.</p>
+
+                    <p>
+                        Simple technology.
+                        Meaningful solutions.
+                    </p>
 
                     <div class="visual-line"></div>
 
@@ -108,8 +142,28 @@ content="https://www.anurudhstudio.com/">
                         <span>ANURUDH STUDIO</span>
                         <span>EST. 2026</span>
                     </div>
+
                 </div>
+
             </div>
+
+        </section>
+
+
+        <!-- INTRO SECTION -->
+        <section class="intro-section">
+
+            <span class="eyebrow">OUR PHILOSOPHY</span>
+
+            <h2>
+                Technology doesn't have to be complicated.
+            </h2>
+
+            <p>
+                We believe the best digital products are the ones
+                that solve real problems without making things
+                unnecessarily complicated.
+            </p>
 
         </section>
 
@@ -118,61 +172,210 @@ content="https://www.anurudhstudio.com/">
         <section class="apps-section" id="apps">
 
             <div class="section-heading">
+
                 <span class="eyebrow">OUR PRODUCTS</span>
 
-                <h2>Apps We Build</h2>
+                <h2>Built to Be Useful.</h2>
 
                 <p>
-                    Explore our collection of useful Android applications.
+                    Discover digital tools designed to make
+                    everyday tasks simpler.
                 </p>
+
             </div>
+
 
             <div class="apps-grid">
 
-                <div class="app-card">
-                    <div class="app-icon">💰</div>
+                <!-- APP 1 -->
+                <article class="app-card">
+
+                    <div class="app-icon" aria-hidden="true">
+                        💰
+                    </div>
 
                     <h3>MySaving</h3>
 
                     <p>
-                        Manage your daily expenses and keep track
-                        of your money with ease.
+                        A simple money management application
+                        to record daily expenses and keep track
+                        of personal finances.
                     </p>
 
-                    <span class="app-status">Android Application</span>
-                </div>
+                    <span class="app-status">
+                        Android Application
+                    </span>
 
-                <div class="app-card">
-                    <div class="app-icon">🏷️</div>
+                </article>
+
+
+                <!-- APP 2 -->
+                <article class="app-card">
+
+                    <div class="app-icon" aria-hidden="true">
+                        🏷️
+                    </div>
 
                     <h3>Discount Jano</h3>
 
                     <p>
-                        Discover discounts and save money
-                        while shopping.
+                        Discover shopping discounts and useful
+                        offers to make smarter purchasing
+                        decisions.
                     </p>
 
-                    <span class="app-status">Android Application</span>
-                </div>
+                    <span class="app-status">
+                        Android Application
+                    </span>
 
-                <div class="app-card">
-                    <div class="app-icon">📅</div>
+                </article>
+
+
+                <!-- APP 3 -->
+                <article class="app-card">
+
+                    <div class="app-icon" aria-hidden="true">
+                        📅
+                    </div>
 
                     <h3>Age Calculator</h3>
 
                     <p>
-                        Calculate your age quickly with a
-                        simple and easy-to-use tool.
+                        Calculate your exact age with a simple,
+                        convenient and easy-to-use calculator.
                     </p>
 
-                    <span class="app-status">Android Application</span>
-                </div>
+                    <span class="app-status">
+                        Android Application
+                    </span>
+
+                </article>
 
             </div>
 
+
             <p class="apps-note">
-                More useful apps are coming soon.
+                We are continuously working on new ideas
+                and useful digital products.
             </p>
+
+        </section>
+
+
+        <!-- WHY US SECTION -->
+        <section class="why-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">WHAT WE BELIEVE</span>
+
+                <h2>Simple Ideas. Useful Products.</h2>
+
+                <p>
+                    Our focus is on building applications
+                    that are practical, accessible and easy to use.
+                </p>
+
+            </div>
+
+
+            <div class="why-grid">
+
+                <article class="why-card">
+                    <div class="why-icon">✦</div>
+
+                    <h3>Practical Solutions</h3>
+
+                    <p>
+                        We focus on solving everyday problems
+                        through useful digital tools.
+                    </p>
+                </article>
+
+
+                <article class="why-card">
+                    <div class="why-icon">◈</div>
+
+                    <h3>Simple Experiences</h3>
+
+                    <p>
+                        We believe applications should be
+                        easy to understand and convenient to use.
+                    </p>
+                </article>
+
+
+                <article class="why-card">
+                    <div class="why-icon">↗</div>
+
+                    <h3>Continuous Improvement</h3>
+
+                    <p>
+                        We keep learning, improving and
+                        developing better digital experiences.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- APPROACH SECTION -->
+        <section class="approach-section" id="approach">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">OUR APPROACH</span>
+
+                <h2>From Idea to Application.</h2>
+
+                <p>
+                    Every useful product begins with understanding
+                    a problem and finding a simple solution.
+                </p>
+
+            </div>
+
+
+            <div class="approach-grid">
+
+                <article class="approach-card">
+                    <span class="step-number">01</span>
+
+                    <h3>Understand</h3>
+
+                    <p>
+                        Identify everyday problems and
+                        understand what users actually need.
+                    </p>
+                </article>
+
+
+                <article class="approach-card">
+                    <span class="step-number">02</span>
+
+                    <h3>Build</h3>
+
+                    <p>
+                        Turn ideas into simple and practical
+                        mobile applications.
+                    </p>
+                </article>
+
+
+                <article class="approach-card">
+                    <span class="step-number">03</span>
+
+                    <h3>Improve</h3>
+
+                    <p>
+                        Learn from feedback and continuously
+                        improve our products.
+                    </p>
+                </article>
+
+            </div>
 
         </section>
 
@@ -180,15 +383,18 @@ content="https://www.anurudhstudio.com/">
         <!-- ABOUT SECTION -->
         <section class="about-section" id="about">
 
-            <span class="eyebrow">WHO WE ARE</span>
+            <span class="eyebrow">ABOUT ANURUDH STUDIO</span>
 
-            <h2>Technology Should Be Simple.</h2>
+            <h2>Building Technology for Everyday Life.</h2>
 
             <p>
                 Anurudh Studio is an independent app development
                 studio focused on creating practical digital
-                products. Our goal is to turn everyday problems
-                into simple and useful mobile experiences.
+                products for everyday users.
+
+                Our mission is to transform simple ideas into
+                useful applications through thoughtful design,
+                technology and continuous improvement.
             </p>
 
         </section>
@@ -197,17 +403,18 @@ content="https://www.anurudhstudio.com/">
         <!-- CONTACT SECTION -->
         <section class="contact-section" id="contact">
 
-            <span class="eyebrow">GET IN TOUCH</span>
+            <span class="eyebrow">LET'S CONNECT</span>
 
-            <h2>Have an Idea or Feedback?</h2>
+            <h2>Have an Idea, Question or Feedback?</h2>
 
             <p>
-                We would love to hear from you.
+                We are always interested in hearing your thoughts
+                and feedback about our products.
             </p>
 
             <a href="mailto:contact@anurudhstudio.com"
                 class="primary-btn">
-                Contact Us →
+                Get in Touch →
             </a>
 
         </section>
@@ -218,23 +425,28 @@ content="https://www.anurudhstudio.com/">
     <!-- FOOTER -->
     <footer class="footer">
 
-        <a href="#" class="logo">
+        <a href="#home" class="logo">
             Anurudh<span>Studio</span>
         </a>
 
         <p>
-            Building useful digital experiences.
+            Building simple and useful digital experiences.
         </p>
 
+
         <div class="footer-links">
+
             <a href="#home">Home</a>
-            <a href="#apps">Apps</a>
+            <a href="#apps">Our Apps</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
+
         </div>
 
+
         <div class="copyright">
-            © <span id="year"></span> Anurudh Studio. All rights reserved.
+            © <span id="year"></span>
+            Anurudh Studio. All rights reserved.
         </div>
 
     </footer>
